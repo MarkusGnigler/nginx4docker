@@ -1,4 +1,4 @@
-FROM nginx:1.31.0-alpine
+FROM nginx:1.31.10-alpine
 
 LABEL \ 
     version=1.0.5 \
